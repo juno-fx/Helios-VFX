@@ -144,6 +144,17 @@ packages:
   - rhel: xcb-util-wm
     debian: libxcb-util0-dev
 
+  # ========================================
+  # DaVinci Resolve Dependencies
+  # ========================================
+  - debian: libapr1
+    rhel: apr
+  - debian: libaprutil1
+    rhel: apr-util
+  - debian: libfuse2
+    rhel: fuse-libs
+
+
   # ===============================
   # System Utilities and Libraries
   # ===============================
